@@ -1,24 +1,23 @@
-# Veer Hooda
+![Veer Hooda — systems and on-device machine learning](assets/profile-header.webp)
 
-I’m an engineering student in Pune, India. I work on operating-system ports, on-device machine learning, and full-stack applications.
+I’m an engineering student in Pune. I like getting software to run on hardware it wasn’t built for, and figuring out what breaks along the way.
 
 [LinkedIn](https://www.linkedin.com/in/veer-hooda-a9905b375/) · [Email](mailto:veerhooda@icloud.com)
 
-## Selected work
+## Projects
 
-### [iOS on OnePlus 2](https://github.com/Veerhooda/iOS)
+<a href="https://github.com/Veerhooda/iOS/blob/main/docs/img-fable27-homescreen.png"><img align="right" hspace="12" width="112" alt="iOS 12.5.7 Home Screen running on the OnePlus 2" src="https://raw.githubusercontent.com/Veerhooda/iOS/main/docs/img-fable27-homescreen.png"></a>
 
-Boots iOS 12.5.7 to the Home Screen on a OnePlus 2, with touch input and GPU-accelerated UI compositing. The [companion XNU port](https://github.com/Veerhooda/xnu) contains the kernel and driver work.
+**[iOS on OnePlus 2](https://github.com/Veerhooda/iOS)**\
+iOS 12.5.7 running on a OnePlus 2, with working touch input and GPU compositing. [XNU kernel and drivers](https://github.com/Veerhooda/xnu)
 
-### [Beacon](https://github.com/Veerhooda/Qualcomm-Incident-Report)
+**[Beacon](https://github.com/Veerhooda/Qualcomm-Incident-Report)**\
+Speak an incident report and review the draft on the same device. Built with Team 300 at Megathon X and [benchmarked on Qualcomm hardware](https://github.com/Veerhooda/Qualcomm-Incident-Report/blob/main/docs/evaluation.md).
 
-A team project from Megathon X that turns spoken incident reports into editable drafts. Transcription and field extraction run on a Qualcomm development kit.
+**[Social Sentinel](https://github.com/Veerhooda/Social-Media-Sentinel)**\
+One dashboard for tracking topics, sentiment, and interactions across public activity on X, Telegram, and YouTube.
 
-### [Social Sentinel](https://github.com/Veerhooda/Social-Media-Sentinel)
-
-A FastAPI and React dashboard that brings public activity from X, Telegram, and YouTube into one timeline for sentiment, topic, and interaction network analysis.
-
-## Contributions
+## Contribution snake
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Veerhooda/Veerhooda/output/github-contribution-grid-snake-dark.svg">
