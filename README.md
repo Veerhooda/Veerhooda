@@ -1,22 +1,22 @@
 # Veer Hooda
 
-I’m an engineering student in Pune, India. I build mobile and desktop apps, and I study Linux internals and systems programming in C++.
+I’m an engineering student in Pune, India. I work on operating-system ports, on-device machine learning, and full-stack applications.
 
 [LinkedIn](https://www.linkedin.com/in/veer-hooda-a9905b375/) · [Email](mailto:veerhooda@icloud.com)
 
 ## Selected work
 
-### [AstroSphere](https://github.com/Veerhooda/AstroSphere)
+### [iOS on OnePlus 2](https://github.com/Veerhooda/iOS)
 
-A Flutter sky map that uses your phone’s orientation to help you find stars and planets. The object catalog works offline.
+Boots iOS 12.5.7 to the Home Screen on a OnePlus 2, with touch input and GPU-accelerated UI compositing. The [companion XNU port](https://github.com/Veerhooda/xnu) contains the kernel and driver work.
 
-### [MacDim](https://github.com/Veerhooda/macdim)
+### [Beacon](https://github.com/Veerhooda/Qualcomm-Incident-Report)
 
-An Electron prototype for a macOS menu bar utility designed to blur the desktop behind your active window.
+A team project from Megathon X that turns spoken incident reports into editable drafts. Transcription and field extraction run on a Qualcomm development kit.
 
-### [AURA ONE](https://github.com/Veerhooda/AURA_ONE)
+### [Social Sentinel](https://github.com/Veerhooda/Social-Media-Sentinel)
 
-A hospital monitoring prototype that streams simulated patient vitals to a web dashboard and a Flutter app.
+A FastAPI and React dashboard that brings public activity from X, Telegram, and YouTube into one timeline for sentiment, topic, and interaction network analysis.
 
 ## Contributions
 
