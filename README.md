@@ -1,19 +1,29 @@
-![Veer Hooda — systems and on-device machine learning](assets/profile-header.webp)
+<h1><img src="assets/profile-header-name.webp" alt="Veer Hooda"></h1>
 
-I’m an engineering student in Pune. I like getting software to run on hardware it wasn’t built for, and figuring out what breaks along the way.
+**I like getting software to run where it wasn’t designed to.**\
+I’m an engineering student in Pune, India.
 
 [LinkedIn](https://www.linkedin.com/in/veer-hooda-a9905b375/) · [Email](mailto:veerhooda@icloud.com)
 
 ## Projects
 
-**[iOS on OnePlus 2](https://github.com/Veerhooda/iOS)**\
-iOS 12.5.7 running on a OnePlus 2, with working touch input and GPU compositing. [XNU kernel and drivers](https://github.com/Veerhooda/xnu)
+### iOS on OnePlus 2
 
-**[Beacon](https://github.com/Veerhooda/Qualcomm-Incident-Report)**\
-Speak an incident report and review the draft on the same device. Built with Team 300 at Megathon X and [benchmarked on Qualcomm hardware](https://github.com/Veerhooda/Qualcomm-Incident-Report/blob/main/docs/evaluation.md).
+iOS 12.5.7 boots to the Home Screen on a OnePlus 2, with working touch input and GPU compositing.
 
-**[Social Sentinel](https://github.com/Veerhooda/Social-Media-Sentinel)**\
-One dashboard for tracking topics, sentiment, and interactions across public activity on X, Telegram, and YouTube.
+[Port notes](https://github.com/Veerhooda/iOS) · [XNU kernel and drivers](https://github.com/Veerhooda/xnu)
+
+### Beacon
+
+A voice-to-report app built with Team 300 at Megathon X. It transcribes speech and fills in an editable incident report on a Qualcomm development kit.
+
+[Source code](https://github.com/Veerhooda/Qualcomm-Incident-Report) · [On-device benchmarks](https://github.com/Veerhooda/Qualcomm-Incident-Report/blob/main/docs/evaluation.md)
+
+### Social Sentinel
+
+A dashboard for tracking topics, sentiment, and interactions across public activity on X, Telegram, and YouTube.
+
+[Source code and local demo](https://github.com/Veerhooda/Social-Media-Sentinel#quickstart)
 
 ## Contribution snake
 
