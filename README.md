@@ -6,7 +6,7 @@ I’m an engineering student in Pune. I like getting software to run on hardware
 
 ## Projects
 
-<a href="https://github.com/Veerhooda/iOS/blob/main/docs/img-fable27-homescreen.png"><img align="right" hspace="12" width="112" alt="iOS 12.5.7 Home Screen running on the OnePlus 2" src="https://raw.githubusercontent.com/Veerhooda/iOS/main/docs/img-fable27-homescreen.png"></a>
+<a href="https://github.com/Veerhooda/iOS/blob/main/docs/img-fable27-homescreen.png"><img align="right" hspace="12" width="14%" alt="iOS 12.5.7 Home Screen running on the OnePlus 2" src="https://raw.githubusercontent.com/Veerhooda/iOS/main/docs/img-fable27-homescreen.png"></a>
 
 **[iOS on OnePlus 2](https://github.com/Veerhooda/iOS)**\
 iOS 12.5.7 running on a OnePlus 2, with working touch input and GPU compositing. [XNU kernel and drivers](https://github.com/Veerhooda/xnu)
