@@ -1,6 +1,6 @@
 <h1><img src="assets/profile-header-name.webp" alt="Veer Hooda"></h1>
 
-**I’m an engineering student.**\
+**I’m an engineering student.**
 
 [LinkedIn](https://www.linkedin.com/in/veer-hooda-a9905b375/) · [Email](mailto:veerhooda@icloud.com)
 
